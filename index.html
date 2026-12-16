@@ -68,6 +68,32 @@
     margin-top: 28px;
   }
   a { color: #7a3e12; }
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 8px 0 8px;
+  }
+  a.card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    background: #fffaf3;
+    border: 1px solid #e4d8c6;
+    overflow: hidden;
+  }
+  a.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+  }
+  a.card .body { padding: 12px 14px 14px; }
+  a.card h3 { margin: 0 0 4px; font-size: 1.12rem; font-weight: normal; color: #7a3e12; text-decoration: underline; }
+  a.card .meta-line { margin: 0; font-family: system-ui, sans-serif; font-size: 0.92rem; color: #5c5146; }
+  a.card .note-line { margin: 6px 0 0; }
+  .credit { color: #6a5d4d; font-size: 0.85rem; }
   footer { margin-top: 28px; color: #6a5d4d; font-size: 0.9rem; }
 </style>
 </head>
@@ -96,6 +122,69 @@
     <li><span class="num purple">7</span> <a href="https://maps.google.com/?cid=3956850909224153812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Xochimilco, Cuemanco</a></li>
     <li><span class="num gray">A</span> Mexico City airport</li>
   </ul>
+
+
+  <h2>Place cards</h2>
+  <p>Tap a card to open that place in Google Maps.</p>
+  <div class="cards">
+    <a class="card" href="https://maps.google.com/?cid=10470655760320782119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="1-cathedral.jpg" alt="Mexico City Metropolitan Cathedral">
+      <div class="body">
+        <h3><span class="num">1</span>Mexico City Metropolitan Cathedral</h3>
+        <p class="meta-line">★ 4.8 (24,659) · Pl. de la Constitución S/N, Centro Histórico</p>
+        <p class="note-line">On the Zócalo. Friday Masses at 9:30 AM, noon, and 6:00 PM.</p>
+      </div>
+    </a>
+    <a class="card" href="https://maps.google.com/?cid=10128805338444740272&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="2-templo-mayor.jpg" alt="Ruins of the Templo Mayor">
+      <div class="body">
+        <h3><span class="num">2</span>Templo Mayor Museum</h3>
+        <p class="meta-line">★ 4.8 (35,472) · Seminario 8, Centro Histórico</p>
+        <p class="note-line">Right beside the Cathedral. Open Friday 9:00 AM to 5:00 PM.</p>
+      </div>
+    </a>
+    <a class="card" href="https://maps.google.com/?cid=1718141752200063183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="3-bellas-artes.jpg" alt="Palacio de Bellas Artes">
+      <div class="body">
+        <h3><span class="num">3</span>Palacio de Bellas Artes</h3>
+        <p class="meta-line">★ 4.8 (197,703) · Av. Juárez S/N, Centro Histórico</p>
+        <p class="note-line">A short walk west of the Zócalo. Listed hours Friday 11:00 AM to 6:00 PM.</p>
+      </div>
+    </a>
+    <a class="card" href="https://maps.google.com/?cid=9521483601320789284&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="4-anthropology.jpg" alt="Entrance of the Museo Nacional de Antropología">
+      <div class="body">
+        <h3><span class="num blue">4</span>Museo Nacional de Antropología</h3>
+        <p class="meta-line">★ 4.8 (93,617) · Av. Paseo de la Reforma, Chapultepec</p>
+        <p class="note-line">In Chapultepec Park. Open Friday 9:00 AM to 5:00 PM.</p>
+      </div>
+    </a>
+    <a class="card" href="https://maps.google.com/?cid=14375161407256749274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="5-teotihuacan.jpg" alt="Pyramids at Teotihuacan">
+      <div class="body">
+        <h3><span class="num green">5</span>San Juan Teotihuacán</h3>
+        <p class="meta-line">San Juan Teotihuacán, State of Mexico</p>
+        <p class="note-line">Pyramids of the Sun and Moon. Open 8:00 AM to 5:00 PM, last entry 4:30 PM.</p>
+      </div>
+    </a>
+    <a class="card" href="https://maps.google.com/?cid=5584006415673124640&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="6-san-jacinto.jpg" alt="Facade of San Jacinto Church in San Ángel">
+      <div class="body">
+        <h3><span class="num purple">6</span>Parroquia San Jacinto</h3>
+        <p class="meta-line">★ 4.7 (3,185) · Pl. San Jacinto 18 Bis, San Ángel</p>
+        <p class="note-line">Friday hours 8:00 AM to 1:00 PM and 4:00 PM to 7:45 PM.</p>
+      </div>
+    </a>
+    <a class="card" href="https://maps.google.com/?cid=3956850909224153812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">
+      <img src="7-xochimilco.jpg" alt="Trajinera boat on a Xochimilco canal">
+      <div class="body">
+        <h3><span class="num purple">7</span>Trajineras Xochimilco, Embarcadero Cuemanco</h3>
+        <p class="meta-line">★ 4.4 (7,562) · Embarcadero Cuemanco, Xochimilco</p>
+        <p class="note-line">Canal boat rides. Listed open daily 8:00 AM to 8:00 PM.</p>
+      </div>
+    </a>
+  </div>
+  <p class="credit">Photos: Ulisesmorales, Juan Carlos Fonseca Mata, Xavier Quetzalcoatl Contreras Castillo, kornemuz, Hdlrosa, José Luiz, and ProtoplasmaKid, via Wikimedia Commons, CC BY-SA.</p>
 
   <h2>Ideas for the day</h2>
 
